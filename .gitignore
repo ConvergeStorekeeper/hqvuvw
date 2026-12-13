@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.i
+.vs/
+
+# Local source backups - superseded by git, kept on disk.
+# The trailing * matters: `*.bak[0-9]` alone let `.bak10` and `.bak11` through.
+*.bak
+*.bak[0-9]*
+
+# Golden test pictures (tests/chart_golden.exe writes them on failure or --bmp).
+tests/out/
